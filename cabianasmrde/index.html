@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>擦边asmr_擦边asmr音频解析_擦边asmr声效测评</title>
+<meta name="description" content="擦边asmr专注声效解构与听感测评，梳理擦边asmr音频手法、设备选择与收听建议，帮助听众理性辨别边缘声效作品。">
+<meta name="keywords" content="擦边asmr,擦边asmr音频,擦边asmr声效测评">
+<link rel="canonical" href="https://www.cabianasmr.example/">
+<meta property="og:title" content="擦边asmr_擦边asmr音频解析_擦边asmr声效测评">
+<meta property="og:description" content="擦边asmr的声效解构、听感测评与收听建议，理性判断边缘声效作品。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b4bd6;
+  --brand-dark:#3f32a8;
+  --accent:#e8623f;
+  --accent-soft:#fff1ec;
+  --ink:#1d1b2e;
+  --ink-2:#4b4860;
+  --ink-3:#7a7790;
+  --line:#e6e4f2;
+  --bg:#f7f6fd;
+  --bg-2:#ffffff;
+  --teal:#0f9a8a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(45,38,110,.08);
+  --shadow-lg:0 18px 46px rgba(45,38,110,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:1rem;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+p{margin:0 0 1rem}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .8rem;font-weight:700}
+h1{font-size:clamp(1.7rem,4.4vw,2.8rem);letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.08rem,2vw,1.3rem)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;color:var(--ink);
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#8f7cf0);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(91,75,214,.35);
+}
+.logo b{color:var(--brand-dark)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--bg);border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  color:var(--ink-2);font-size:.94rem;padding:.5rem .72rem;border-radius:9px;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.is-active{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .4rem .35rem .9rem;
+}
+.search-box input{
+  border:0;background:transparent;font-size:.9rem;color:var(--ink);
+  width:11rem;font-family:inherit;padding:.25rem 0;
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 480px at 12% -10%,rgba(91,75,214,.20),transparent 60%),
+    radial-gradient(700px 420px at 96% 8%,rgba(232,98,63,.18),transparent 62%),
+    linear-gradient(180deg,#fbfaff 0%,#f3f1fc 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.2rem 0 3.4rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand-dark);background:#eeeaff;border-radius:999px;
+  padding:.32rem .85rem;margin-bottom:1.1rem;font-weight:700;
+}
+.hero h1 span{color:var(--brand-dark)}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:44ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:12px;padding:.75rem 1.35rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(91,75,214,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;box-shadow:var(--shadow-lg)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{min-width:88px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.8rem;color:var(--ink-3)}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;box-shadow:var(--shadow-lg);border:1px solid #fff}
+.wave-badge{
+  position:absolute;bottom:-14px;left:-10px;
+  background:#fff;border-radius:14px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.55rem;
+  font-size:.82rem;color:var(--ink-2);border:1px solid var(--line);
+}
+.wave-badge i{
+  width:26px;height:26px;border-radius:8px;background:var(--accent-soft);
+  display:grid;place-items:center;color:var(--accent);font-style:normal;font-size:.9rem;
+}
+
+/* ---------- generic section ---------- */
+section{padding:3.4rem 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .kicker{
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:800;display:block;margin-bottom:.55rem;
+}
+.section-head p{color:var(--ink-2)}
+.bg-alt{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#d7d1f7}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.card .tagline{
+  font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--teal);font-weight:800;display:block;margin-bottom:.5rem;
+}
+.icon-dot{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:#eef0ff;color:var(--brand-dark);font-size:1.15rem;margin-bottom:.9rem;font-weight:700;
+}
+
+/* ---------- filter / list ---------- */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.87rem;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(91,75,214,.25)}
+.filter-note{font-size:.82rem;color:var(--ink-3);margin-left:auto}
+.audio-list{display:grid;gap:1rem}
+.audio-item{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.audio-item:hover{transform:translateX(4px);box-shadow:var(--shadow-lg)}
+.audio-item img{border-radius:12px;width:96px;height:72px;object-fit:cover}
+.audio-item h3{font-size:1.02rem;margin-bottom:.22rem}
+.audio-item p{font-size:.88rem;color:var(--ink-3);margin:0}
+.meta-row{display:flex;gap:.7rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-3);margin-top:.35rem}
+.meta-row b{color:var(--brand-dark);font-weight:700}
+.actions{display:flex;gap:.4rem;align-items:center}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.42rem .62rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:all .18s;white-space:nowrap;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.is-liked{background:var(--accent-soft);border-color:#f6c3b4;color:var(--accent)}
+.icon-btn.is-saved{background:#e8f7f4;border-color:#bfe7e0;color:var(--teal)}
+.empty-tip{padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* ---------- process ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem 1.2rem 1.2rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  background:var(--brand);color:#fff;font-size:.76rem;font-weight:800;
+  border-radius:9px;padding:.22rem .55rem;letter-spacing:.06em;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* ---------- faq ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#faf9ff}
+.faq-q i{font-style:normal;color:var(--brand-dark);transition:transform .22s;font-weight:700}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1.1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* ---------- notion / accordion quote ---------- */
+.panel{
+  background:linear-gradient(135deg,#25203f,#3a3163);color:#eae7ff;
+  border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.4fr 1fr;
+  gap:2rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.panel h2{color:#fff}
+.panel p{color:#c9c4e8;font-size:.95rem}
+.panel .kv{display:grid;gap:.8rem}
+.panel .kv div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.75rem .9rem;font-size:.85rem;color:#ded9ff}
+.panel .kv b{display:block;color:#fff;font-size:.95rem;margin-bottom:.15rem}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1b1830;color:#b9b4d6;padding:2.8rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer a{color:#b9b4d6}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.5rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8f8ab0;font-size:.82rem}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 12px 26px rgba(91,75,214,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,24px);
+  background:#1b1830;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+  box-shadow:var(--shadow-lg);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.4rem 0 2.8rem}
+  .hero-art{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    gap:.15rem;padding:.5rem 0 .8rem;border-top:1px solid var(--line);margin-left:0;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem}
+  .search-box{width:100%;margin-top:.4rem}
+  .search-box input{width:100%;flex:1}
+  section{padding:2.4rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .audio-item{grid-template-columns:1fr;gap:.8rem;padding:1rem}
+  .audio-item img{width:100%;height:150px}
+  .actions{flex-wrap:wrap}
+  .filter-note{margin-left:0;width:100%}
+  .hero-stats{gap:1.1rem}
+  .panel{padding:1.5rem;border-radius:18px}
+  .footer-grid{grid-template-columns:1fr}
+  .wave-badge{left:0;bottom:-18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"擦边asmr",
+      "url":"https://www.cabianasmr.example/",
+      "inLanguage":"zh-CN",
+      "description":"擦边asmr声效解构与听感测评平台，梳理边缘声效作品的手法、设备与收听建议。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.cabianasmr.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"擦边asmr声效研究所",
+      "url":"https://www.cabianasmr.example/",
+      "description":"以擦边asmr为研究对象的声效解析与听感测评机构。",
+      "logo":"https://picsum.photos/seed/cabian-logo/120/120",
+      "foundingDate":"2021-05-18"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="擦边asmr 首页">
+      <span class="logo-mark" aria-hidden="true">声</span>
+      <span>擦边<b>asmr</b></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#overview" class="is-active">现象观察</a>
+      <a href="#technique">手法规整</a>
+      <a href="#library">作品清单</a>
+      <a href="#device">设备与听感</a>
+      <a href="#process">测评流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+      <a href="#footer">联系</a>
+      <span class="search-box">
+        <input type="search" id="searchInput" placeholder="筛选作品关键词" aria-label="筛选作品关键词">
+        <button type="button" id="searchBtn">筛选</button>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">边缘声效 · 理性收听</span>
+        <h1 id="hero-title">擦边<span>asmr</span>的声音研究：把模糊的边界听清楚</h1>
+        <p class="lead">擦边asmr并非单一手法，而是由近场收音、双耳定位、气息控制与心理暗示共同构成的听感经验。我们把擦边asmr拆成可被讨论的声学要素，提供作品解析、设备适配与收听边界建议。</p>
+        <div class="hero-actions">
+          <a href="#library" class="btn btn-primary">浏览作品清单</a>
+          <a href="#technique" class="btn btn-ghost">了解擦边asmr手法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>已解析作品</span></div>
+          <div><strong>26</strong><span>收音设备样本</span></div>
+          <div><strong>4.7</strong><span>平均听感评分</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://picsum.photos/seed/cabian-hero/900/620" width="900" height="620" alt="录音工作台上摆放的双耳麦克风与监听耳机，用于擦边asmr声效解析" loading="eager">
+        <div class="wave-badge"><i aria-hidden="true">♫</i><span>近场收音 · 双耳定位</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. OVERVIEW -->
+  <section id="overview" class="bg-alt" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">现象观察</span>
+        <h2 id="overview-title">擦边asmr为什么总能制造"说不清"的临场感</h2>
+        <p>听众对擦边asmr的兴趣，并不完全来自内容本身，而来自声场边界的模糊化处理：声音贴着耳廓流动，却始终不越过明确的叙事线。理解这一点，才能理解听感为何强烈。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">近</div>
+          <span class="tagline">Distance</span>
+          <h3>极近距离的收音距离</h3>
+          <p>当收音头与声源保持在十厘米到二十厘米之间，气流的细微扰动会先于声音抵达。擦边asmr之所以"近"，在于它记录了皮肤附近的空气流动，而不是远场混响。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">向</div>
+          <span class="tagline">Spatial</span>
+          <h3>双耳左右差值</h3>
+          <p>左右耳之间微小的电平差与时间差，会让人误判声源的位置。擦边asmr常用缓慢的水平移动来放大这种差值，使听者产生"有东西在耳边掠过"的判断。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">息</div>
+          <span class="tagline">Breath</span>
+          <h3>气息与语速的控制</h3>
+          <p>气息声是擦边asmr最常被讨论的部分。语速降到正常说话的六成左右，辅音被刻意削弱，听者会更依赖节奏而非词义来理解内容。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">频</div>
+          <span class="tagline">Spectrum</span>
+          <h3>高频的克制处理</h3>
+          <p>过度明亮的高频会让耳朵疲劳。优秀作品在八到十二千赫之间留有空气感，却不做尖锐抬升，从而维持长时间收听的舒适度。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">静</div>
+          <span class="tagline">Silence</span>
+          <h3>留白与断句</h3>
+          <p>擦边asmr的张力往往藏在停顿里。两到三秒的静默会让注意力重新聚焦，也让后续的细小动作显得更近、更具体。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">界</div>
+          <span class="tagline">Boundary</span>
+          <h3>始终存在的边界感</h3>
+          <p>擦边asmr与明确内容之间存在一条默契线。作品的价值在于用声学方式表达距离感，而这条边界一旦失控，听感便会迅速转为不适。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TECHNIQUE -->
+  <section id="technique" aria-labelledby="technique-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">手法规整</span>
+        <h2 id="technique-title">擦边asmr的四类核心手法拆解</h2>
+        <p>把零散的听感经验归纳成可复述的手法，是我们做擦边asmr解析的出发点。以下四类手法在近期的作品中出现频率最高。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tagline">手法一</span>
+          <h3>贴耳低语</h3>
+          <p>录制时嘴唇与麦克风保持不接触，气流斜向进入振膜。这类擦边asmr作品的关键在于气息比例：气流过强会带来吹麦声，过弱则失去临场感。我们统计的样本中，气流占比落在总量三成左右时听感最稳定。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">手法二</span>
+          <h3>异步触发</h3>
+          <p>左右声道不同时触发同一动作，例如一侧先响、另一侧延迟两百毫秒。延迟处理让擦边asmr的空间感从"单点"变成"扫过"，听者注意力会被自然牵引，而不是被突然惊吓。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">手法三</span>
+          <h3>材质叙事</h3>
+          <p>棉布、绒毛、塑料壳、木质桌面，不同材质在擦边asmr里承担不同叙事功能。材质的摩擦粗糙度决定了高频细节的多寡，也决定了听者对大意的想象方向。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">手法四</span>
+          <h3>语速熔断</h3>
+          <p>在长句中途突然放慢甚至停下，是擦边asmr制造悬念的常用方式。语速骤降会让前额叶的判断延迟，听者转而依赖声音的质感与方位来推断情境，这也是该类型容易被反复收听的原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. LIBRARY -->
+  <section id="library" class="bg-alt" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">作品清单</span>
+        <h2 id="library-title">擦边asmr作品解析清单</h2>
+        <p>清单中的每一条都对应一份声效样本，标注了主要手法、收音距离与听感评分。你可以使用下方标签筛选，或直接在上方搜索框输入关键词即时过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button type="button" class="chip is-active" data-filter="all">全部</button>
+        <button type="button" class="chip" data-filter="低语">贴耳低语</button>
+        <button type="button" class="chip" data-filter="异步">异步触发</button>
+        <button type="button" class="chip" data-filter="材质">材质叙事</button>
+        <button type="button" class="chip" data-filter="语速">语速熔断</button>
+        <span class="filter-note" id="filterNote">共 6 条记录</span>
+      </div>
+
+      <div class="audio-list" id="audioList">
+        <article class="audio-item" data-tags="低语 语速" data-title="雾面窗边的呼吸节拍">
+          <img src="https://picsum.photos/seed/cabian-a1/240/180" width="240" height="180" alt="雾面玻璃窗前的双耳录音场景，对应擦边asmr低语作品雾面窗边的呼吸节拍">
+          <div>
+            <h3>雾面窗边的呼吸节拍</h3>
+            <p>以贴耳低语开场，中段语速骤降，停顿被拉长至三秒。整体声场偏左，适合安静环境下的长时间收听。</p>
+            <div class="meta-row"><span>手法：<b>低语 / 语速</b></span><span>收音距离 <b>14cm</b></span><span>评分 <b>4.8</b></span></div>
+          </div>
+          <div class="actions">
+            <button type="button" class="icon-btn like-btn" data-count="186">♡ <span>186</span></button>
+            <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="audio-item" data-tags="异步 低语" data-title="左右错半拍的掠过">
+          <img src="https://picsum.photos/seed/cabian-a2/240/180" width="240" height="180" alt="监听耳罩与左右声道摆位的示意图，对应擦边asmr异步触发作品左右错半拍的掠过">
+          <div>
+            <h3>左右错半拍的掠过</h3>
+            <p>典型异步触发写法，左右声道相差约两百毫秒。擦边asmr的空间扫描感在此条中体现得最完整，听感像物体横向经过。</p>
+            <div class="meta-row"><span>手法：<b>异步 / 低语</b></span><span>收音距离 <b>18cm</b></span><span>评分 <b>4.6</b></span></div>
+          </div>
+          <div class="actions">
+            <button type="button" class="icon-btn like-btn" data-count="142">♡ <span>142</span></button>
+            <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="audio-item" data-tags="材质" data-title="棉布与绒毛的三段摩擦">
+          <img src="https://picsum.photos/seed/cabian-a3/240/180" width="240" height="180" alt="棉布与绒毛材质的近距离纹理照片，对应擦边asmr材质叙事作品棉布与绒毛的三段摩擦">
+          <div>
+            <h3>棉布与绒毛的三段摩擦</h3>
+            <p>三种材质依次出现，粗糙度逐级递增。高频保留适度空气感，是判断擦边asmr材质叙事优劣的参考样本。</p>
+            <div class="meta-row"><span>手法：<b>材质</b></span><span>收音距离 <b>12cm</b></span><span>评分 <b>4.5</b></span></div>
+          </div>
+          <div class="actions">
+            <button type="button" class="icon-btn like-btn" data-count="97">♡ <span>97</span></button>
+            <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="audio-item" data-tags="语速 异步" data-title="中途熄灭的叙事线">
+          <img src="https://picsum.photos/seed/cabian-a4/240/180" width="240" height="180" alt="录音界面波形突然中断的画面，对应擦边asmr语速熔断作品中途熄灭的叙事线">
+          <div>
+            <h3>中途熄灭的叙事线</h3>
+            <p>叙事进行到一半突然停止，仅留环境底噪。这类擦边asmr作品依赖听者自行补全情境，回听率在清单中最高。</p>
+            <div class="meta-row"><span>手法：<b>语速 / 异步</b></span><span>收音距离 <b>16cm</b></span><span>评分 <b>4.9</b></span></div>
+          </div>
+          <div class="actions">
+            <button type="button" class="icon-btn like-btn" data-count="211">♡ <span>211</span></button>
+            <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="audio-item" data-tags="材质 低语" data-title="木纹桌面上的指尖节奏">
+          <img src="https://picsum.photos/seed/cabian-a5/240/180" width="240" height="180" alt="木质桌面上指尖轻敲的近景，对应擦边asmr材质叙事作品木纹桌面上的指尖节奏">
+          <div>
+            <h3>木纹桌面上的指尖节奏</h3>
+            <p>以木质共鸣为主，低频不泥。擦边asmr里少见的中频厚实样本，适合搭配开放式耳机听。</p>
+            <div class="meta-row"><span>手法：<b>材质 / 低语</b></span><span>收音距离 <b>20cm</b></span><span>评分 <b>4.4</b></span></div>
+          </div>
+          <div class="actions">
+            <button type="button" class="icon-btn like-btn" data-count="76">♡ <span>76</span></button>
+            <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="audio-item" data-tags="异步 语速" data-title="延迟半拍的门轴轻响">
+          <img src="https://picsum.photos/seed/cabian-a6/240/180" width="240" height="180" alt="金属门轴缓缓转动的特写，对应擦边asmr异步触发作品延迟半拍的门轴轻响">
+          <div>
+            <h3>延迟半拍的门轴轻响</h3>
+            <p>金属摩擦音被压到极低电平，只在左右交替时浮现。擦边asmr的边界感在这里处理得相当克制。</p>
+            <div class="meta-row"><span>手法：<b>异步 / 语速</b></span><span>收音距离 <b>15cm</b></span><span>评分 <b>4.7</b></span></div>
+          </div>
+          <div class="actions">
+            <button type="button" class="icon-btn like-btn" data-count="118">♡ <span>118</span></button>
+            <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的作品，换个关键词试试，或清空筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- 5. DEVICE -->
+  <section id="device" aria-labelledby="device-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">设备与听感</span>
+        <h2 id="device-title">用对的设备，才听得清擦边asmr的细节</h2>
+        <p>擦边asmr对回放链路的敏感度高于普通音频。左右声道的匹配程度、耳机的隔音能力与底噪控制，都会直接改变判断。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>双耳收音：最接近真实耳廓</h3>
+          <p>双耳麦克风模拟人耳间距与耳廓衍射，录得的擦边asmr在耳机回放时定位最准。缺点是听者耳廓形状不同，定位会略有偏差，属正常现象。</p>
+        </div>
+        <div class="card">
+          <h3>入耳式耳机：需要控制音量</h3>
+          <p>入耳式隔音好、细节足，但近场擦边asmr容易被放大。建议把音量降到日常听歌的七成，先听三分钟再决定是否继续。</p>
+        </div>
+        <div class="card">
+          <h3>开放式耳机：空间但易漏细节</h3>
+          <p>开放式耳机声场宽松，适合听带木质共鸣的擦边asmr作品。环境噪声会削弱高频细节，尽量在安静房间使用。</p>
+        </div>
+        <div class="card">
+          <h3>前置放大与底噪</h3>
+          <p>录音端的底噪是擦边asmr最容易被忽略的问题。样本中底噪低于负六十噪位的作品，长时间收听的舒适度明显更高。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PROCESS -->
+  <section id="process" class="bg-alt" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">测评流程</span>
+        <h2 id="process-title">一份擦边asmr解析是怎么做出来的</h2>
+        <p>我们对每份样本执行统一的四步流程，保证不同年份的评分可以横向比较。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>采样归档</h3>
+          <p>记录采样率、声道配置与原始电平，剔除压缩过度导致细节丢失的样本。</p>
+        </div>
+        <div class="step">
+          <h3>频谱巡检</h3>
+          <p>观察高频抬升与低频堆积情况，标注是否符合擦边asmr的舒适听感区间。</p>
+        </div>
+        <div class="step">
+          <h3>盲听打分</h3>
+          <p>由三名评审在不知来源的前提下独立打分，取中位数减少个体偏好影响。</p>
+        </div>
+        <div class="step">
+          <h3>边界复核</h3>
+          <p>确认作品在表达范围内，对越界样本不予收录，并在报告中标明原因。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于擦边asmr的六个高频疑问</h2>
+        <p>以下问题来自听众来信的整理，回答以声学与听感角度为准，不做内容方向的引导。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">擦边asmr和普通asmr最大的区别是什么？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>普通asmr侧重触发音的完整性，擦边asmr更在意声音与听者之间的距离感。前者让你听到声音，后者让你判断声音"有多近"，这是手法重心上的差异。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一份擦边asmr作品评价差异很大？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>耳廓形状、耳机贴合度与房间底噪都会影响定位判断。擦边asmr大量依赖双耳差值，这些个体差异被放大后，评分自然出现分化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">长时间听擦边asmr会损伤听力吗？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>风险主要来自音量而非类型。近场声源在入耳式设备上容易偏高，建议控制在日常音量的七成以内，并每小时休息五到十分钟。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速判断一份擦边asmr的收音质量？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>先听前十秒的底噪，再听一次左右移动。底噪干净、移动过程电平连续，基本可以判断收音质量在同类型中处于中上水平。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">擦边asmr适合在什么场景收听？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>安静、无干扰且不需要频繁交互的场景最合适，例如阅读或整理。通勤等嘈杂环境会削弱细节，反而增加音量负担。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">你们如何决定一份擦边asmr是否被收录？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>通过前述四步流程后，还需满足边界复核条件：声音表达停留在距离感与临场感层面，未触碰明确内容线。不满足者不收录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. ABOUT -->
+  <section id="about" class="bg-alt" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">关于我们</span>
+        <h2 id="about-title">擦边asmr声效研究所</h2>
+        <p>我们是一支由录音、音频工程与内容评议成员组成的小团队，自二〇二一年起持续做擦边asmr的样本归档与听感测评。</p>
+      </div>
+      <div class="panel">
+        <div>
+          <h2>让边缘声效变得可讨论</h2>
+          <p>擦边asmr长期处在被误解和被夸大之间。我们相信，把它的手法讲清楚、把听感量化，比争论它好坏更有意义。所有解析报告公开评分维度，欢迎同行复核。</p>
+          <p>如果你手上有值得分析的擦边asmr样本，或对我们的评分方法有不同看法，欢迎通过页面底部的联系方式与我们交流。</p>
+        </div>
+        <div class="kv">
+          <div><b>样本归档</b>128 份已解析作品，持续更新</div>
+          <div><b>评分维度</b>收音质量、空间定位、舒适度、边界控制</div>
+          <div><b>更新节奏</b>每月整理一次新增样本</div>
+          <div><b>联系方式</b>hello@cabianasmr.example</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>擦边asmr声效研究所</h3>
+        <p>专注擦边asmr的声音解构、设备适配与听感测评，提供可复述、可比较的擦边asmr音频解析报告。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">现象观察</a></li>
+          <li><a href="#technique">手法规整</a></li>
+          <li><a href="#library">作品清单</a></li>
+          <li><a href="#device">设备与听感</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>专题方向</h3>
+        <ul>
+          <li><a href="#library">贴耳低语样本</a></li>
+          <li><a href="#library">异步触发样本</a></li>
+          <li><a href="#library">材质叙事样本</a></li>
+          <li><a href="#faq">收听边界建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="mailto:hello@cabianasmr.example">hello@cabianasmr.example</a></li>
+          <li><a href="#about">团队与评分方法</a></li>
+          <li><a href="#process">测评流程说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 擦边asmr声效研究所 · 内容仅供声音研究与收听参考</span>
+      <span>理性收听 · 控制音量 · 适度休息</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+
+  /* 2. 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.audio-item'));
+  var note = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var tags = it.dataset.tags || '';
+      var title = (it.dataset.title || '').toLowerCase();
+      var okTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var okKw = !kw || title.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var pass = okTag && okKw;
+      it.style.display = pass ? '' : 'none';
+      if(pass) shown++;
+    });
+    note.textContent = '共 ' + shown + ' 条记录';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-active'); });
+      c.classList.add('is-active');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+      toast('已筛选：' + c.textContent.trim());
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    toast(kw ? '已按“' + kw + '”筛选' : '已显示全部作品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 3. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('is-liked');
+      var num = liked ? base + 1 : base;
+      span.textContent = num;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已为这份擦边asmr作品点赞' : '已取消点赞');
+    });
+  });
+
+  /* 4. 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    function setHeight(){
+      a.style.maxHeight = item.classList.contains('open') ? a.scrollHeight + 'px' : '0px';
+    }
+    setHeight();
+    q.addEventListener('click', function(){
+      var willOpen = !item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(willOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        setHeight();
+      }
+    });
+    window.addEventListener('resize', setHeight);
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = ['overview','technique','library','device','process','faq','about'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('is-active', l.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  /* 复制链接（页脚双击标题触发） */
+  var footTitle = document.querySelector('.site-footer h3');
+  if(footTitle){
+    footTitle.style.cursor = 'pointer';
+    footTitle.title = '点击复制本页链接';
+    footTitle.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+      } else {
+        var t = document.createElement('textarea');
+        t.value = url; document.body.appendChild(t); t.select();
+        try { document.execCommand('copy'); toast('页面链接已复制'); }
+        catch(e){ toast('复制失败，请手动复制地址栏'); }
+        document.body.removeChild(t);
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
